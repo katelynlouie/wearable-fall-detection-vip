@@ -8,7 +8,7 @@ Advisor: Professor Stella Banou
 
 ## Repository Contents
 
-* **`fall_detection_ble.ino`** *(or your `.ino` filename)* — Runs on the Arduino Nano 33 BLE Rev2 to read 3-axis accelerometer data, evaluate a finite state machine (FSM) fall-detection algorithm, drive a vibration alert pattern, and expose BLE characteristics
+* **`fall_detection_ble.ino`** — Runs on the Arduino Nano 33 BLE Rev2 to read 3-axis accelerometer data, evaluate a finite state machine (FSM) fall-detection algorithm, drive a vibration alert pattern, and expose BLE characteristics
 * **`sensor_receiver.py`** — Runs on a host computer using `bleak` to scan for the `MySensor` BLE peripheral, subscribe to acceleration and fall notifications, log samples to `sensor_data.csv`, and print fall alerts
 
 ---
