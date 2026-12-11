@@ -68,3 +68,5 @@ Advisor: Professor Stella Banou
 
 * **Threshold & False-Positive Tuning**: Thresholds (`IMPACT_G`, `MOTION_BAND_G`, `MAX_MOTION_FRAC`, timing windows) are heuristic and need further testing against varied simulated falls and everyday movements (sitting down fast, dropping objects, etc.)
 * **Orientation & Additional Sensors**: Gyroscope/orientation filtering (e.g., complementary or Madgwick/Kalman filtering), impact-location estimation, a manual reset/false-alarm button, and heart-rate sensing (`MAX30102`)were explored in project planning/notes rather than finalized in these two files.
+* **Wearability**: The current 3D-printed enclosure is designed for the protection of electronic components. Further development includes minimizing the space taken up by the cables with a PCB design, and designing the enclosure for wearability.
+
