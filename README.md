@@ -1,6 +1,6 @@
 # Wearable Fall Detection System (VIP Embedded Systems — Fall 2026)
 
-A prototype wrist-worn fall detection system designed for older adults (65+) to detect potential falls, trigger a local vibration alert, and stream accelerometer data and fall alerts over Bluetooth Low Energy (BLE). Built by a 4-person team (Saranika Chakraborty, Julie Hum, Clarice Kuang, Katelyn Louie) for Fall 2026 VIP Embedded Systems using an **Arduino Nano 33 BLE Rev2** (with its onboard BMI270 IMU), a PWM-driven vibration motor, and a Python BLE data logger.
+A prototype wrist-worn fall detection system designed for older adults (65+) to detect potential falls, trigger a local vibration alert, and stream accelerometer data and fall alerts over Bluetooth Low Energy (BLE). Built by a 4-person team (Saranika Chakraborty, Julie Hum, Clarice Kuang, Katelyn Louie) for Fall 2026 VIP Embedded Systems using an **Arduino Nano 33 BLE Rev2** (with its onboard BMI270 IMU), a PWM-driven vibration motor, and a Python BLE data logger. Currently, the vibration motor is attached to the Arduino Nano through a breadboard, making it unsuitable to be wrist-worn because of its size. Future work on this project involves creating a PCB for a more compact size (wrist-fitting).
 
 Advisor: Professor Stella Banou
 
