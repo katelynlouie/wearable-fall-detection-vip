@@ -1,6 +1,6 @@
 # Wearable Fall Detection System (VIP Embedded Systems — Fall 2026)
 
-A prototype wrist-worn fall detection system designed for older adults (65+) to detect potential falls, trigger a local vibration alert, and stream accelerometer data and fall alerts over Bluetooth Low Energy (BLE). Built by a 4-person team (Saranika Chakraborty, Julie Hum, Clarice Kuang, Katelyn Louie) for Fall 2026 VIP Embedded Systems using an **Arduino Nano 33 BLE Rev2** (with its onboard BMI270 IMU), a PWM-driven vibration motor, and a Python BLE data logger. Currently, the vibration motor is attached to the Arduino Nano through a breadboard, making it unsuitable to be wrist-worn because of its size. Future work on this project involves creating a PCB for a more compact size (wrist-fitting).
+A prototype wrist-worn fall detection system designed for older adults (65+) to detect potential falls, trigger a local vibration alert, and stream accelerometer data and fall alerts over Bluetooth Low Energy (BLE). Built by a 4-person team (Saranika Chakraborty, Julie Hum, Clarice Kuang, Katelyn Louie) for Fall 2026 VIP Embedded Systems using an **Arduino Nano 33 BLE Rev2** (with its onboard BMI270 IMU), a PWM-driven vibration motor, and a Python BLE data logger. 
 
 Advisor: Professor Stella Banou
 
@@ -68,5 +68,5 @@ Advisor: Professor Stella Banou
 
 * **Threshold & False-Positive Tuning**: Thresholds (`IMPACT_G`, `MOTION_BAND_G`, `MAX_MOTION_FRAC`, timing windows) are heuristic and need further testing against varied simulated falls and everyday movements (sitting down fast, dropping objects, etc.)
 * **Orientation & Additional Sensors**: Gyroscope/orientation filtering (e.g., complementary or Madgwick/Kalman filtering), impact-location estimation, a manual reset/false-alarm button, and heart-rate sensing (`MAX30102`)were explored in project planning/notes rather than finalized in these two files.
-* **Wearability**: The current 3D-printed enclosure is designed for the protection of electronic components. Further development includes minimizing the space taken up by the cables with a PCB design, and designing the enclosure for wearability.
+* **Wearability**: The current 3D-printed enclosure is designed for the protection of electronic components. In addition, the vibration motor is attached to the Arduino Nano through a breadboard, making it unsuitable to be wrist-worn because of its size. Further development includes minimizing the space taken up by the cables and breadboard with a PCB design, and designing the enclosure for wearability.
 
